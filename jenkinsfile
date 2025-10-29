@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKERHUB_CREDENTIALS = credentials('.')   // Jenkins credentials ID for DockerHub
+        DOCKERHUB_CREDENTIALS = credentials('.')   
         DOCKER_IMAGE = "chandu57839/project"
     }
 
